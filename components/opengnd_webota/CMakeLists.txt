@@ -1,0 +1,24 @@
+idf_component_register(
+    SRCS
+        "src/opengnd_webota.c"
+    INCLUDE_DIRS
+        "include"
+        "../../hardware"
+    PRIV_INCLUDE_DIRS
+        "src"
+    REQUIRES
+        opengnd_board_power
+        opengnd_fw_switcher
+        opengnd_skin_runtime
+        esp_http_server
+        app_update
+        esp_partition
+        bootloader_support
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_timer
+        espressif__cjson
+        log
+)

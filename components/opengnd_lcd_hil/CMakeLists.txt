@@ -1,0 +1,23 @@
+idf_component_register(
+    SRCS
+        "src/opengnd_lcd_hil.c"
+    INCLUDE_DIRS
+        "include"
+        "../../hardware"
+    REQUIRES
+        esp_driver_spi
+        esp_driver_gpio
+        esp_driver_i2c
+        esp_adc
+        esp_driver_usb_serial_jtag
+        esp_psram
+        esp_http_server
+        esp_timer
+        esp_hw_support
+        esp_rom
+        espressif__cjson
+        freertos
+        log
+    PRIV_REQUIRES
+        opengnd_board_power
+)

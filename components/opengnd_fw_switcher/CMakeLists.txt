@@ -1,0 +1,24 @@
+idf_component_register(
+    SRCS
+        "src/opengnd_fw_switcher.c"
+    INCLUDE_DIRS
+        "include"
+        "../../hardware"
+    REQUIRES
+        opengnd_board_power
+        opengnd_utf8_font
+        opengnd_lcd_hil
+        app_update
+        esp_app_format
+        esp_partition
+        bootloader_support
+        esp_http_client
+        esp_http_server
+        mbedtls
+        nvs_flash
+        esp_driver_gpio
+        esp_timer
+        espressif__cjson
+        freertos
+        log
+)

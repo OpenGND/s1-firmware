@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "src/opengnd_utf8_font.c"
+        "src/opengnd_utf8_font_table.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        log
+)

@@ -1,0 +1,15 @@
+idf_component_register(
+    SRCS
+        "src/opengnd_skin_runtime.c"
+    INCLUDE_DIRS
+        "include"
+        "../../hardware"
+    REQUIRES
+        esp_http_server
+        esp_partition
+        spi_flash
+        nvs_flash
+        espressif__cjson
+        log
+        vfs
+)

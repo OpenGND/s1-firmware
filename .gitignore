@@ -1,0 +1,54 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env*
+firmware/esphome/secrets.yaml
+secrets.yaml
+
+# ESP-IDF Build Artifacts
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
+*.bin
+*.elf
+*.map
+*.o
+*.a
+
+# ESPHome Build Artifacts
+.esphome/
+*.ota.bin
+
+# Node.js (@opengnd/agent-hud CLI & MCP)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+.npm/
+
+# Python (tools/pack_gndskin.py)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Generated Skin & Release Bundles
+*.gndskin
+dist/
+out/
+tools/hil-autotest/hil-results/
+tools/agent-hud-cli/hil-results/
+
+# Third-party binary SDK fetched via scripts/fetch_agora_iot_sdk.sh
+components/opengnd_agora_rtc/agora_iot_sdk/

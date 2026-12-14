@@ -1,0 +1,6 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf: ">=5.0"
+  espressif/cjson: "^1.7.17"
+  espressif/mdns: "^1.2.0"
+  espressif/esp_websocket_client: "^1.2.0"
